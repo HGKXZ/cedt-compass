@@ -9,8 +9,8 @@ export default function CategorySection({ catKey, lang, items, theme }) {
   return (
     <div className="mb-8 sm:mb-10">
       <h2
-        className="mb-3 text-xl sm:text-2xl font-semibold tracking-wide"
-        style={{ color: tokens.brass, fontFamily: "Georgia, 'Source Serif 4', serif" }}
+        className="mb-3 text-xl sm:text-2xl font-bold"
+        style={{ color: tokens.brass }}
       >
         {cat.label[lang]}
       </h2>

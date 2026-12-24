@@ -1,4 +1,6 @@
+import { cookies } from "next/headers";
 import CompassPage from "@/components/CompassPage";
+import { readPreference } from "@/lib/preferences";
 import { SITE_URL } from "@/lib/site";
 
 const jsonLd = {
@@ -9,14 +11,19 @@ const jsonLd = {
   url: SITE_URL,
 };
 
-export default function Home() {
+export default async function Home() {
+  const cookieStore = await cookies();
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <CompassPage />
+      <CompassPage
+        initialLang={readPreference(cookieStore, "lang")}
+        initialTheme={readPreference(cookieStore, "theme")}
+      />
     </>
   );
 }

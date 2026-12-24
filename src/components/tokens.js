@@ -6,6 +6,8 @@ export const themes = {
     navy: "#F2EFE6",
     navySoft: "#B9C2CC",
     brass: "#D9A94B",
+    snow: "#ffffff",
+    croissant: "#D9A94B",
   },
   light: {
     page: "#F7F4EB",
@@ -13,7 +15,9 @@ export const themes = {
     paperLine: "#DCD3B8",
     navy: "#1B2A41",
     navySoft: "#3C4C63",
-    brass: "#A87C2C",
+    brass: "#7D560F",
+    snow: "#9db8d6",
+    croissant: "#C07A2C",
   },
 };
 
