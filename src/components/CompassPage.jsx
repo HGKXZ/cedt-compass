@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { savePreference } from "@/lib/preferences";
 import { getTokens } from "./tokens";
-import { links, copy } from "./data";
+import { links } from "./data";
 import Header from "./Header";
 import CategorySection from "./CategorySection";
 import CroissantPattern from "./CroissantPattern";
@@ -45,13 +45,11 @@ export default function CompassPage({ initialLang, initialTheme }) {
       />
 
       <main className="px-4 sm:px-8 pt-6 sm:pt-8 pb-10 max-w-5xl mx-auto">
-        <p className="mb-8 text-base sm:text-lg leading-relaxed text-pretty" style={{ color: tokens.navySoft }}>
-          {copy[lang].intro}
-        </p>
-
-        {grouped.map((g) => (
-          <CategorySection key={g.key} catKey={g.key} lang={lang} items={g.items} theme={theme} />
-        ))}
+        <div data-nosnippet>
+          {grouped.map((g) => (
+            <CategorySection key={g.key} catKey={g.key} lang={lang} items={g.items} theme={theme} />
+          ))}
+        </div>
       </main>
     </div>
   );

@@ -19,7 +19,8 @@ export const metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     title: "CEDT Compass",
-    description: "Find your way to every CEDT portal.",
+    description:
+      "CEDT Compass รวมเว็บไซต์ทั้งหมดของสาขา CEDT คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัยไว้ในที่เดียว ทั้งลงทะเบียนวิชาเลือก Capstone ดูผลการเรียนและสมรรถนะ สมัครและประเมินการฝึกงาน และแลกแต้มกิจกรรม Talent Journey",
     url: SITE_URL,
     siteName: "CEDT Compass",
     locale: "th_TH",

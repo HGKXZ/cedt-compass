@@ -48,16 +48,13 @@ export const links = [
   },
 ];
 
-// \u00A0 (non-breaking space) and \u2060 (word joiner) keep names and phrases on one line.
 export const copy = {
   th: {
     title: "CEDT Compass",
     subtitle: "ทางลัดไปยังทุกเว็บไซต์ของสาขา CEDT",
-    intro: "CEDT\u00A0Compass รวมเว็บไซต์ทั้งหมดของสาขา\u00A0CEDT คณะ\u2060วิศวกรรมศาสตร์ จุฬาลงกรณ์\u2060มหาวิทยาลัยไว้\u2060ใน\u2060ที่เดียว ทั้งลง\u2060ทะเบียนวิชาเลือก Capstone ดูผล\u2060การ\u2060เรียนและสมรรถนะ สมัครและประเมิน\u2060การ\u2060ฝึกงาน และแลกแต้มกิจกรรม Talent\u00A0Journey",
   },
   en: {
     title: "CEDT Compass",
     subtitle: "Find your way to every CEDT portal.",
-    intro: "CEDT\u00A0Compass gathers every website for CEDT students at the Faculty of Engineering, Chulalongkorn\u00A0University in one place: elective registration, Capstone, grades and competency levels, internship applications and evaluations, and Talent\u00A0Journey activity points.",
   },
 };

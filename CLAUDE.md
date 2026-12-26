@@ -29,7 +29,7 @@ To add a link, append to `links`. To add a category, add it to `categoryStyle` *
 
 **Snow.** `Snow.jsx` runs every year from 25 December 00:00 to 1 January 23:59, Bangkok time. To preview it on any date, open `/?snow` on the dev server; production ignores the parameter.
 
-**SEO.** `SITE_URL` in `src/lib/site.js` feeds the metadata, JSON-LD, robots and sitemap. The Thai meta description in `src/app/layout.js` duplicates `copy.th.intro` (minus its invisible no-break characters); keep them in sync. `data-nosnippet` in `Header.jsx` deliberately keeps header text out of search snippets. `public/google*.html` is the Google Search Console verification file; do not delete it.
+**SEO.** `SITE_URL` in `src/lib/site.js` feeds the metadata, JSON-LD, robots and sitemap. The Thai meta description in `src/app/layout.js` appears twice, in `metadata.description` and `metadata.openGraph.description`; keep them in sync. `data-nosnippet` in `Header.jsx` and around the card sections in `CompassPage.jsx` deliberately keeps page text out of search snippets, so Google prefers the meta description. `public/google*.html` is the Google Search Console verification file; do not delete it.
 
 **Security headers.** `next.config.mjs` sets a strict CSP on every route. Scripts, styles, fonts, images and `fetch` calls are limited to `'self'` (plus inline scripts/styles and `data:`/`blob:` images), so any third-party asset, analytics script or external API needs a CSP change there.
 
